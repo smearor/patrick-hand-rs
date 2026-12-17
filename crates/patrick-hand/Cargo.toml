@@ -1,0 +1,19 @@
+[package]
+name = "patrick-hand"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Patrick Hand typeface as embedded font assets for the Smearor ecosystem - behind `EmbeddedFont` tables."
+
+[features]
+default = []
+# every bundled variant
+all = ["regular"]
+regular = []
+
+[dependencies]
+smearor-commons-font.workspace = true
